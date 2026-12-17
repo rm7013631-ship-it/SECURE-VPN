@@ -1,0 +1,6 @@
+{
+  "name": "SecureVPN",
+  "description": "Real OpenVPN client for Android powered by live VPN Gate relay servers and custom .ovpn profiles with real-time IP verification and traffic statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
